@@ -1,0 +1,14 @@
+---
+name: Person
+version: 1.0.0
+authors:
+- Callum Sykes
+description: >
+  A tiny plugin to create a person in your model for scale.
+url: https://github.com/clicky/Person
+keywords:
+- person
+- scale
+- reference
+- figure
+icon: logo.png
